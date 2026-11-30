@@ -58,7 +58,8 @@ public static class AcronymConstants
         "TTL",
         "IO",
         "MCP",
-        "ASCII"
+        "ASCII",
+        "ULD"
     };
 
     /// <summary>
