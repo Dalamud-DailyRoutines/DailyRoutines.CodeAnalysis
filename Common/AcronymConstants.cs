@@ -59,7 +59,8 @@ public static class AcronymConstants
         "IO",
         "MCP",
         "ASCII",
-        "ULD"
+        "ULD",
+        "VCDIFF"
     };
 
     /// <summary>
